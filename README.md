@@ -38,6 +38,7 @@ main.py                     ← pipeline entry point
 output_skeleton.mp4         ← generated: annotated video
 joint_angles_plot.png       ← generated: angle time-series
 activity_classification.png ← generated: predicted vs ground-truth
+RESULTS.md                  ← comprehensive results report
 ```
 
 ---
@@ -72,3 +73,10 @@ python main.py
 | Rule-Based Classification | Elbow angle thresholds (≤70° Up, ≥145° Down) |
 | Accuracy Evaluation | Compared against manually labelled GT segments |
 | Rep Counting | Down→Up transitions increment the rep counter |
+
+---
+
+## Documentation
+
+See **RESULTS.md** for detailed technical documentation, architecture diagrams, algorithms, and performance notes.
+
