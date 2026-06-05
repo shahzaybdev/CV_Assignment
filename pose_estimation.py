@@ -22,9 +22,6 @@ import cv2
 import numpy as np
 from collections import deque
 import mediapipe as mp
-import mediapipe.python.solutions.pose as mp_pose_lib
-import mediapipe.python.solutions.drawing_utils as mp_drawing_lib
-import mediapipe.python.solutions.drawing_styles as mp_style_lib
 import config
 
 
@@ -95,11 +92,8 @@ def process_video(source=None, output_path=None):
     source      = source      or config.VIDEO_SOURCE
     output_path = output_path or config.OUTPUT_VIDEO
 
-    # ── MediaPipe setup ──────────────────────────────────────────────────────
-    mp_pose    = mp_pose_lib
-    mp_drawing = mp_drawing_lib
-    mp_style   = mp_style_lib
-    pose = mp_pose.Pose(
+     # ── MediaPipe setup ──────────────────────────────────────────────────────
+    pose = mp.solutions.pose.Pose(
         min_detection_confidence=config.MIN_DETECTION_CONFIDENCE,
         min_tracking_confidence=config.MIN_TRACKING_CONFIDENCE
     )
